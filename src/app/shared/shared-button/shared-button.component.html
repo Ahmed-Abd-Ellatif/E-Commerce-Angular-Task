@@ -1,0 +1,13 @@
+<button
+  class="button"
+  [class]="className"
+  [class.full-width]="isFullWidth"
+  [disabled]="isDisabled"
+  (click)="onClickEvent()"
+>
+  @if(isIcon){
+  <i [class]="iconName"></i>
+
+  }
+  {{ label }}
+</button>

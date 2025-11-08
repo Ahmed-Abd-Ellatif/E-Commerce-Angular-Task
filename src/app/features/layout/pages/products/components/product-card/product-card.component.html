@@ -1,0 +1,13 @@
+<div class="product-card">
+  <div class="product-image">
+    <img [src]="product.imagePath" [alt]="product.name" />
+  </div>
+  <h3>{{ product.name }}</h3>
+  <p>{{ product.description }}</p>
+  <app-shared-button
+    [label]="product.stock === 0 ? 'Out of stock' : 'Add to cart'"
+    [isFullWidth]="true"
+    [isDisabled]="product.stock === 0"
+    (clickEvent)="addToCart(product)"
+  ></app-shared-button>
+</div>

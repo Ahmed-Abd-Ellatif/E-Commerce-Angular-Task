@@ -1,0 +1,19 @@
+<div class="container">
+  <h3>Button Component Variants</h3>
+  <div class="button-variants">
+    <app-shared-button label="Primary Button" className="primary" />
+    <app-shared-button label="Secondary Button" className="secondary" />
+    <app-shared-button label="Danger Button" className="danger" />
+    <app-shared-button
+      label="Filter"
+      className="primary"
+      [isIcon]="true"
+      iconName="fa-solid fa-filter"
+    />
+    <app-shared-button
+      className="light"
+      [isIcon]="true"
+      iconName="fa-regular fa-heart"
+    />
+  </div>
+</div>

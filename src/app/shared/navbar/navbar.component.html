@@ -1,0 +1,30 @@
+<nav>
+  <div class="logo">
+    <i class="fa-solid fa-basket-shopping"></i>
+    <h3>E-Commerce App</h3>
+  </div>
+  <div class="tabs">
+    <ul>
+      <li
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        Home
+      </li>
+      <li routerLink="products" routerLinkActive="active">Products</li>
+      <li routerLink="about" routerLinkActive="active">About</li>
+      <li routerLink="contact" routerLinkActive="active">Contact</li>
+    </ul>
+  </div>
+  <div class="cart">
+    <app-shared-button
+      className="light"
+      [isIcon]="true"
+      iconName="fa-solid fa-cart-shopping"
+    />
+    @if (cartCount() > 0) {
+    <span>{{ cartCount() < 10 ? cartCount() : "+9" }}</span>
+    }
+  </div>
+</nav>

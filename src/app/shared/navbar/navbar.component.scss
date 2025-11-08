@@ -1,0 +1,54 @@
+nav {
+  background-color: #f6f8f7;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  margin-bottom: 40px;
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    i {
+      color: #0c7ee5;
+      font-size: 20px;
+    }
+  }
+  .tabs {
+    ul {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      li {
+        list-style: none;
+        cursor: pointer;
+        color: #404448;
+        transition: all 0.35s ease-in-out;
+        &:hover {
+          color: #0c7ee5;
+        }
+        &.active {
+          color: #0c7ee5;
+        }
+      }
+    }
+  }
+
+  .cart {
+    position: relative;
+    span {
+      background-color: #ff4500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 15px;
+      height: 15px;
+      font-size: 12px;
+      border-radius: 50%;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+    }
+  }
+}

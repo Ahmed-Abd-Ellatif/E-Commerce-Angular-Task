@@ -1,0 +1,28 @@
+.hero-section {
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  margin-bottom: 40px;
+
+  .left-side {
+    background-image: linear-gradient(to right, #3c74a5, #ceb5d0);
+    width: 50%;
+    height: 100%;
+  }
+  .right-side {
+    width: 50%;
+    h1 {
+      margin-bottom: 16px;
+    }
+    p {
+      color: #888;
+      margin-bottom: 16px;
+    }
+  }
+}
